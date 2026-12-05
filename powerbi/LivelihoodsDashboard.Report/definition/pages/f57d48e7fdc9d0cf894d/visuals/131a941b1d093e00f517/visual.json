@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.4.0/schema.json",
+  "name": "131a941b1d093e00f517",
+  "position": {
+    "x": 326.0,
+    "y": 20,
+    "z": 1000,
+    "width": 294.0,
+    "height": 110,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "households"
+                    }
+                  },
+                  "Property": "Records Flagged"
+                }
+              },
+              "queryRef": "households.Records Flagged",
+              "nativeQueryRef": "Records Flagged"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

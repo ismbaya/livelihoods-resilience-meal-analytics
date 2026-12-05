@@ -1,0 +1,125 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.4.0/schema.json",
+  "name": "a980a850b1c6813231ba",
+  "position": {
+    "x": 20,
+    "y": 215,
+    "z": 10000,
+    "width": 820,
+    "height": 245,
+    "tabOrder": 10000
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "households"
+                    }
+                  },
+                  "Property": "lga"
+                }
+              },
+              "queryRef": "households.lga",
+              "nativeQueryRef": "lga"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "households"
+                    }
+                  },
+                  "Property": "Avg Income Before"
+                }
+              },
+              "queryRef": "households.Avg Income Before",
+              "nativeQueryRef": "Avg Income Before"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "households"
+                    }
+                  },
+                  "Property": "Avg Income After"
+                }
+              },
+              "queryRef": "households.Avg Income After",
+              "nativeQueryRef": "Avg Income After"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "households"
+                  }
+                },
+                "Property": "Avg Income After"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "labels": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Average monthly income by LGA, before and after (NGN)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

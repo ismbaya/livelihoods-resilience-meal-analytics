@@ -1,0 +1,158 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.4.0/schema.json",
+  "name": "1264ecd41a23826d57bd",
+  "position": {
+    "x": 20,
+    "y": 485,
+    "z": 11000,
+    "width": 1240,
+    "height": 225,
+    "tabOrder": 11000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "households"
+                    }
+                  },
+                  "Property": "lga"
+                }
+              },
+              "queryRef": "households.lga",
+              "nativeQueryRef": "lga"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "households"
+                    }
+                  },
+                  "Property": "Total Households"
+                }
+              },
+              "queryRef": "households.Total Households",
+              "nativeQueryRef": "Total Households"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "households"
+                    }
+                  },
+                  "Property": "Avg Income Before"
+                }
+              },
+              "queryRef": "households.Avg Income Before",
+              "nativeQueryRef": "Avg Income Before"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "households"
+                    }
+                  },
+                  "Property": "Avg Income After"
+                }
+              },
+              "queryRef": "households.Avg Income After",
+              "nativeQueryRef": "Avg Income After"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "households"
+                    }
+                  },
+                  "Property": "Avg Income Change %"
+                }
+              },
+              "queryRef": "households.Avg Income Change %",
+              "nativeQueryRef": "Avg Income Change %"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "households"
+                    }
+                  },
+                  "Property": "Income Increased %"
+                }
+              },
+              "queryRef": "households.Income Increased %",
+              "nativeQueryRef": "Income Increased %"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "households"
+                    }
+                  },
+                  "Property": "Safety Net %"
+                }
+              },
+              "queryRef": "households.Safety Net %",
+              "nativeQueryRef": "Safety Net %"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "households"
+                    }
+                  },
+                  "Property": "Complaint Resolution %"
+                }
+              },
+              "queryRef": "households.Complaint Resolution %",
+              "nativeQueryRef": "Complaint Resolution %"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'LGA indicator table'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

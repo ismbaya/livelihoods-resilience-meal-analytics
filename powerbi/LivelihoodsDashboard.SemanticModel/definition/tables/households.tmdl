@@ -1,0 +1,210 @@
+table households
+	lineageTag: ee4eb2bd-478b-8c14-d54b-7946d82e4fbb
+
+	measure 'Total Households' = COUNTROWS(households)
+		formatString: #,0
+		displayFolder: Reach
+		lineageTag: b91b50cb-3953-3e49-d54d-e3cc0eefa4bb
+
+	measure 'Female Share' = DIVIDE(CALCULATE([Total Households], households[sex] = "Female"), [Total Households])
+		formatString: 0.0%
+		displayFolder: Reach
+		lineageTag: 24c438bb-3a63-9289-4542-ec1ca9d0f703
+
+	measure 'Income Increased %' = DIVIDE(CALCULATE([Total Households], households[income_increased] = "Yes"), [Total Households])
+		formatString: 0.0%
+		displayFolder: Outcomes
+		lineageTag: a2e1e8ac-abd2-a2f3-de7c-5888ff965371
+
+	measure 'Avg Income Before' = AVERAGE(households[income_before_ngn])
+		formatString: #,0
+		displayFolder: Outcomes
+		lineageTag: 7edecab3-7c91-ee00-a86e-3d61119eee94
+
+	measure 'Avg Income After' = AVERAGE(households[income_after_ngn])
+		formatString: #,0
+		displayFolder: Outcomes
+		lineageTag: 7697be24-b3a4-1097-18c0-4f8a096bffe5
+
+	measure 'Avg Income Gain' = AVERAGE(households[income_change_ngn])
+		formatString: #,0
+		displayFolder: Outcomes
+		lineageTag: 9baa7462-5324-18d4-0bff-af4a5c77baaf
+
+	measure 'Avg Income Change %' = DIVIDE([Avg Income After] - [Avg Income Before], [Avg Income Before])
+		formatString: 0.0%
+		displayFolder: Outcomes
+		lineageTag: 9fbd00f7-8d0d-399e-d384-76acc1197dff
+
+	measure 'Safety Net %' = DIVIDE(CALCULATE([Total Households], households[social_safety_net_enrolled] = "Yes"), [Total Households])
+		formatString: 0.0%
+		displayFolder: Outcomes
+		lineageTag: 6dd1894c-8381-a865-dd2d-adc02a7c060b
+
+	measure 'Complaints Submitted' = CALCULATE([Total Households], households[complaint_submitted] = "Yes")
+		formatString: #,0
+		displayFolder: Accountability
+		lineageTag: 48bc45b6-ef89-dee3-c7bd-7d4c6006f3cd
+
+	measure 'Complaints Resolved' = CALCULATE([Total Households], households[complaint_resolved] = "Yes")
+		formatString: #,0
+		displayFolder: Accountability
+		lineageTag: 6cdfaaf2-086e-bf57-2fba-fa66f2befece
+
+	measure 'Open Complaints' = [Complaints Submitted] - [Complaints Resolved]
+		formatString: #,0
+		displayFolder: Accountability
+		lineageTag: 2d182112-2ecd-7b94-fc67-4c7dc9d420d0
+
+	measure 'Complaint Resolution %' = DIVIDE([Complaints Resolved], [Complaints Submitted])
+		formatString: 0.0%
+		displayFolder: Accountability
+		lineageTag: e99e8a0e-a486-e0d3-85e1-12579a628554
+
+	measure 'Records Flagged' = CALCULATE([Total Households], FILTER(households, households[flag_household_id_duplicate] = "Yes" || households[flag_sex_group_mismatch] = "Yes" || ISBLANK(households[age])))
+		formatString: #,0
+		displayFolder: Data quality
+		lineageTag: f55c6776-121b-b6cb-c22d-9ce3623a8a33
+
+	column respondent_id
+		dataType: string
+		summarizeBy: none
+		sourceColumn: respondent_id
+		lineageTag: 11258bca-53cd-db5b-f61d-b5ec05a09961
+
+	column household_id
+		dataType: string
+		summarizeBy: none
+		sourceColumn: household_id
+		lineageTag: 34ad7796-8877-d01b-85e2-fe90948afde3
+
+	column state
+		dataType: string
+		summarizeBy: none
+		sourceColumn: state
+		lineageTag: def3f6fa-32c6-5b3f-00e3-0046a6a9992f
+
+	column lga
+		dataType: string
+		summarizeBy: none
+		sourceColumn: lga
+		lineageTag: 4920309e-aabd-b9c2-e88c-4ffa29812914
+
+	column ward
+		dataType: string
+		summarizeBy: none
+		sourceColumn: ward
+		lineageTag: ad56097e-0b56-2088-48fd-28ca3edc53dc
+
+	column community
+		dataType: string
+		summarizeBy: none
+		sourceColumn: community
+		lineageTag: b145398d-0b27-1bd7-d0a3-e83ae7daf4c9
+
+	column sex
+		dataType: string
+		summarizeBy: none
+		sourceColumn: sex
+		lineageTag: b7990424-cee2-2f4a-5df9-f6c6b2402a4c
+
+	column age
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: age
+		lineageTag: cb38619e-0f30-a34f-0c4e-bb561fc6a3c0
+
+	column age_group
+		dataType: string
+		summarizeBy: none
+		sourceColumn: age_group
+		lineageTag: 5169d99f-59f6-90a5-e345-25a89bd4afb7
+
+	column vulnerability_group
+		dataType: string
+		summarizeBy: none
+		sourceColumn: vulnerability_group
+		lineageTag: 2b3bc989-9c4c-d091-2b6f-28499ace604f
+
+	column disability_status
+		dataType: string
+		summarizeBy: none
+		sourceColumn: disability_status
+		lineageTag: ab418f1c-72d1-b7b1-13b2-754b4f05c6c2
+
+	column training_received
+		dataType: string
+		summarizeBy: none
+		sourceColumn: training_received
+		lineageTag: 8689202f-8841-caff-5b74-516bf71adaff
+
+	column social_safety_net_enrolled
+		dataType: string
+		summarizeBy: none
+		sourceColumn: social_safety_net_enrolled
+		lineageTag: 01885896-57f9-723a-c76c-92d0ca77d109
+
+	column income_before_ngn
+		dataType: int64
+		summarizeBy: sum
+		sourceColumn: income_before_ngn
+		lineageTag: d40d1c2d-3337-74f2-33d8-1d64ab54a8a9
+
+	column income_after_ngn
+		dataType: int64
+		summarizeBy: sum
+		sourceColumn: income_after_ngn
+		lineageTag: 39677ff7-299e-d8ba-d143-699c57008224
+
+	column income_change_ngn
+		dataType: int64
+		summarizeBy: sum
+		sourceColumn: income_change_ngn
+		lineageTag: 2e52d6a9-9bd5-924d-1042-84f7dd4ab76e
+
+	column income_change_pct
+		dataType: double
+		summarizeBy: none
+		sourceColumn: income_change_pct
+		lineageTag: ca9346f0-8533-aef6-9cdd-5fdccc5cf459
+
+	column income_increased
+		dataType: string
+		summarizeBy: none
+		sourceColumn: income_increased
+		lineageTag: 56db6413-3b06-03fa-ab41-10673344f68a
+
+	column complaint_submitted
+		dataType: string
+		summarizeBy: none
+		sourceColumn: complaint_submitted
+		lineageTag: f0914ac1-917b-35d7-550a-31e5233f0d5e
+
+	column complaint_resolved
+		dataType: string
+		summarizeBy: none
+		sourceColumn: complaint_resolved
+		lineageTag: 73bbb3e8-d62a-c747-dae3-087e93b94691
+
+	column flag_household_id_duplicate
+		dataType: string
+		summarizeBy: none
+		sourceColumn: flag_household_id_duplicate
+		lineageTag: 0d766d36-354b-be93-1956-b3ab35d53681
+
+	column flag_sex_group_mismatch
+		dataType: string
+		summarizeBy: none
+		sourceColumn: flag_sex_group_mismatch
+		lineageTag: 5cf9f06f-0467-3da1-e48d-a948b0c36a2d
+
+	partition households = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "households_clean.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Selected = Table.SelectColumns(Promoted, {"respondent_id", "household_id", "state", "lga", "ward", "community", "sex", "age", "age_group", "vulnerability_group", "disability_status", "training_received", "social_safety_net_enrolled", "income_before_ngn", "income_after_ngn", "income_change_ngn", "income_change_pct", "income_increased", "complaint_submitted", "complaint_resolved", "flag_household_id_duplicate", "flag_sex_group_mismatch"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"respondent_id", type text}, {"household_id", type text}, {"state", type text}, {"lga", type text}, {"ward", type text}, {"community", type text}, {"sex", type text}, {"age", Int64.Type}, {"age_group", type text}, {"vulnerability_group", type text}, {"disability_status", type text}, {"training_received", type text}, {"social_safety_net_enrolled", type text}, {"income_before_ngn", Int64.Type}, {"income_after_ngn", Int64.Type}, {"income_change_ngn", Int64.Type}, {"income_change_pct", type number}, {"income_increased", type text}, {"complaint_submitted", type text}, {"complaint_resolved", type text}, {"flag_household_id_duplicate", type text}, {"flag_sex_group_mismatch", type text}}, "en-GB")
+				in
+				    Typed

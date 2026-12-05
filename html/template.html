@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kebbi livelihoods programme | outcome dashboard</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+  :root { --navy:#1f3a5f; --teal:#1f6e8c; --orange:#e07a2e; --green:#2e8b57; --bg:#f4f7f9; --card:#fff;
+          --ink:#1d2530; --muted:#5d6b78; --line:#dde5eb; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: "Segoe UI", Arial, sans-serif; color:var(--ink); background:var(--bg); }
+  header { background:var(--navy); color:#fff; padding:22px 32px 18px; }
+  header h1 { margin:0; font-size:22px; font-weight:600; }
+  header p { margin:6px 0 0; color:#c9d6e2; font-size:13.5px; max-width:980px; }
+  main { padding:18px 32px 40px; max-width:1400px; margin:0 auto; }
+  .filters { display:flex; flex-wrap:wrap; gap:12px; align-items:end; background:var(--card); padding:14px 16px;
+             border:1px solid var(--line); border-radius:8px; }
+  .filters label { font-size:11.5px; font-weight:600; color:var(--muted); display:block; margin-bottom:4px; text-transform:uppercase; letter-spacing:.04em; }
+  .filters select { padding:7px 10px; border:1px solid #c5d2dc; border-radius:6px; min-width:180px; font-size:14px; background:#fffdf5; }
+  .filters button { padding:8px 14px; border:0; border-radius:6px; background:var(--teal); color:#fff; cursor:pointer; font-size:13.5px; }
+  .filters .count { margin-left:auto; font-size:13px; color:var(--muted); }
+  .kpis { display:grid; grid-template-columns:repeat(6, 1fr); gap:12px; margin:16px 0; }
+  .kpi { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:14px 16px; border-top:4px solid var(--teal); }
+  .kpi .label { font-size:12px; color:var(--muted); }
+  .kpi .value { font-size:26px; font-weight:700; color:var(--navy); margin-top:6px; }
+  .kpi .sub { font-size:11.5px; color:var(--muted); margin-top:2px; }
+  .grid { display:grid; grid-template-columns: 1.15fr 1fr; gap:14px; }
+  .grid3 { display:grid; grid-template-columns: repeat(3, 1fr); gap:14px; margin-top:14px; }
+  .panel { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:14px 16px; }
+  .panel h2 { font-size:15px; margin:0 0 4px; color:var(--navy); font-weight:600; }
+  .panel .note { font-size:12px; color:var(--muted); margin:0 0 10px; }
+  #map { height:470px; border-radius:6px; background:#eef2f5; }
+  .chartbox { position:relative; height:300px; }
+  .chartbox.tall { height:470px; }
+  .legend { background:#fff; padding:8px 10px; border-radius:6px; font-size:12px; line-height:18px; box-shadow:0 1px 4px rgba(0,0,0,.2); }
+  .legend i { width:14px; height:14px; float:left; margin-right:6px; opacity:.9; }
+  .metric-switch { display:flex; gap:6px; margin-bottom:8px; flex-wrap:wrap; }
+  .metric-switch button { border:1px solid #c5d2dc; background:#fff; border-radius:16px; padding:4px 11px; font-size:12.5px; cursor:pointer; }
+  .metric-switch button.on { background:var(--teal); color:#fff; border-color:var(--teal); }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th, td { padding:7px 8px; border-bottom:1px solid var(--line); text-align:right; }
+  th:first-child, td:first-child { text-align:left; }
+  th { background:#eef3f6; color:var(--navy); font-weight:600; cursor:pointer; position:sticky; top:0; }
+  .tablewrap { max-height:380px; overflow:auto; }
+  footer { font-size:12px; color:var(--muted); margin-top:22px; line-height:1.6; }
+  footer a { color:var(--teal); }
+  @media (max-width: 1100px) { .kpis { grid-template-columns:repeat(3, 1fr); } .grid, .grid3 { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Livelihoods and resilience programme, Kebbi State</h1>
+  <p>Outcome dashboard built from a household survey of programme participants (n = __N__). Income is monthly household income in naira, reported before and after the programme. Use the filters; every number, chart and the map recalculate.</p>
+</header>
+<main>
+  <section class="filters">
+    <div><label for="f-lga">LGA</label><select id="f-lga"></select></div>
+    <div><label for="f-sex">Sex</label><select id="f-sex"></select></div>
+    <div><label for="f-training">Training received</label><select id="f-training"></select></div>
+    <div><label for="f-vuln">Vulnerability group</label><select id="f-vuln"></select></div>
+    <div><button id="reset">Reset filters</button></div>
+    <div class="count" id="count"></div>
+  </section>
+
+  <section class="kpis" id="kpis"></section>
+
+  <section class="grid">
+    <div class="panel">
+      <h2>Map of LGA results</h2>
+      <p class="note">Grey LGAs were not in the survey sample. Click an LGA to filter the dashboard by it.</p>
+      <div class="metric-switch" id="metric-switch"></div>
+      <div id="map"></div>
+    </div>
+    <div class="panel">
+      <h2>Average monthly income by LGA, before and after (NGN)</h2>
+      <p class="note">Sorted by income after the programme.</p>
+      <div class="chartbox tall"><canvas id="c-lga"></canvas></div>
+    </div>
+  </section>
+
+  <section class="grid3">
+    <div class="panel"><h2>Average income gain by training type</h2><p class="note">NGN per month</p>
+      <div class="chartbox"><canvas id="c-training"></canvas></div></div>
+    <div class="panel"><h2>Outcomes by vulnerability group</h2><p class="note">Share of households</p>
+      <div class="chartbox"><canvas id="c-vuln"></canvas></div></div>
+    <div class="panel"><h2>Complaints and feedback</h2><p class="note">Status of complaints submitted</p>
+      <div class="chartbox"><canvas id="c-complaints"></canvas></div></div>
+  </section>
+
+  <section class="panel" style="margin-top:14px">
+    <h2>LGA indicator table</h2>
+    <p class="note">Click a column header to sort.</p>
+    <div class="tablewrap"><table id="tbl"></table></div>
+  </section>
+
+  <footer>
+    <strong>Method.</strong> Raw survey cleaned in Python (pandas): inconsistent codes recoded, two LGA spellings corrected, an impossible age set to missing,
+    complaint skip logic applied and __FLAGS__ records flagged for field verification (duplicate IDs, men recorded in women-only groups). Indicators defined in SQL views
+    and checked against the Excel and Power BI versions. This is a before and after comparison with no comparison group, so changes cannot be attributed to the programme alone.
+    No names or contact details are held in this data.<br>
+    <strong>Boundaries.</strong> Nigeria LGA polygons (2003 edition) from the open-source naijR package. Basemap &copy; OpenStreetMap contributors.<br>
+    Built by Simon Mbaya James with Python, SQL, Leaflet and Chart.js.
+  </footer>
+</main>
+
+<script>
+const DATA = __DATA__;
+const GEO = __GEO__;
+
+const NGN = v => (v == null || isNaN(v)) ? "n/a" : "₦" + Math.round(v).toLocaleString("en-GB");
+const PCT = v => (v == null || isNaN(v)) ? "n/a" : (v * 100).toFixed(1) + "%";
+const mean = a => a.length ? a.reduce((s, x) => s + x, 0) / a.length : NaN;
+const share = (rows, f) => rows.length ? rows.filter(f).length / rows.length : NaN;
+const COL = { navy:"#1f3a5f", teal:"#1f6e8c", orange:"#e07a2e", green:"#2e8b57", grey:"#9aa5ae", red:"#c0392b" };
+Chart.defaults.font.family = '"Segoe UI", Arial, sans-serif';
+Chart.defaults.font.size = 12;
+
+const filters = { lga:"f-lga", sex:"f-sex", training_received:"f-training", vulnerability_group:"f-vuln" };
+for (const [field, id] of Object.entries(filters)) {
+  const el = document.getElementById(id);
+  const vals = [...new Set(DATA.map(d => d[field]))].sort();
+  el.innerHTML = '<option value="">All</option>' + vals.map(v => `<option>${v}</option>`).join("");
+  el.addEventListener("change", render);
+}
+document.getElementById("reset").onclick = () => { Object.values(filters).forEach(id => document.getElementById(id).value = ""); render(); };
+
+function current(except) {
+  return DATA.filter(d => Object.entries(filters).every(([f, id]) => {
+    if (f === except) return true;
+    const v = document.getElementById(id).value; return !v || d[f] === v; }));
+}
+
+function summarise(rows) {
+  const sub = rows.filter(d => d.complaint_submitted === "Yes");
+  return {
+    n: rows.length,
+    inc: share(rows, d => d.income_increased === "Yes"),
+    before: mean(rows.map(d => d.income_before_ngn)),
+    after: mean(rows.map(d => d.income_after_ngn)),
+    gain: mean(rows.map(d => d.income_change_ngn)),
+    safety: share(rows, d => d.social_safety_net_enrolled === "Yes"),
+    female: share(rows, d => d.sex === "Female"),
+    submitted: sub.length,
+    resolved: sub.length ? sub.filter(d => d.complaint_resolved === "Yes").length / sub.length : NaN,
+  };
+}
+function groupBy(rows, key) {
+  const m = {}; rows.forEach(d => (m[d[key]] = m[d[key]] || []).push(d)); return m;
+}
+
+// ---------- KPIs
+function renderKpis(s) {
+  const change = (s.after - s.before) / s.before;
+  const tiles = [
+    ["Households reached", s.n.toLocaleString("en-GB"), PCT(s.female) + " female respondents"],
+    ["Income increased", PCT(s.inc), "households with higher income"],
+    ["Average income before", NGN(s.before), "per month"],
+    ["Average income after", NGN(s.after), (isNaN(change) ? "" : (change >= 0 ? "+" : "") + (change * 100).toFixed(1) + "% on baseline")],
+    ["On a safety net", PCT(s.safety), "enrolled households"],
+    ["Complaints resolved", PCT(s.resolved), s.submitted + " complaints submitted"],
+  ];
+  document.getElementById("kpis").innerHTML = tiles.map(([l, v, sub]) =>
+    `<div class="kpi"><div class="label">${l}</div><div class="value">${v}</div><div class="sub">${sub}</div></div>`).join("");
+}
+
+// ---------- map
+const METRICS = {
+  pct_change: { label:"Income change %", fmt:v => (v*100).toFixed(1) + "%", get:s => (s.after - s.before) / s.before, colours:["#edf8e9","#bae4b3","#74c476","#31a354","#006d2c"] },
+  inc:        { label:"Income increased %", fmt:PCT, get:s => s.inc, colours:["#eff3ff","#bdd7e7","#6baed6","#3182bd","#08519c"] },
+  safety:     { label:"Safety net %", fmt:PCT, get:s => s.safety, colours:["#f2f0f7","#cbc9e2","#9e9ac8","#756bb1","#54278f"] },
+  resolved:   { label:"Complaints resolved %", fmt:PCT, get:s => s.resolved, colours:["#d7191c","#fdae61","#ffffbf","#a6d96a","#1a9641"] },
+  n:          { label:"Households", fmt:v => v, get:s => s.n, colours:["#feedde","#fdbe85","#fd8d3c","#e6550d","#a63603"] },
+};
+let metric = "pct_change";
+document.getElementById("metric-switch").innerHTML = Object.entries(METRICS).map(([k, m]) =>
+  `<button data-k="${k}" class="${k === metric ? "on" : ""}">${m.label}</button>`).join("");
+document.querySelectorAll("#metric-switch button").forEach(b => b.onclick = () => {
+  metric = b.dataset.k; document.querySelectorAll("#metric-switch button").forEach(x => x.classList.toggle("on", x === b)); render(); });
+
+const map = L.map("map", { zoomSnap: 0.25, scrollWheelZoom: false });
+L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 12, opacity: 0.45,
+  attribution: "&copy; OpenStreetMap contributors" }).addTo(map);
+let geoLayer, legend;
+
+function renderMap() {
+  const rows = current("lga");
+  const by = groupBy(rows, "lga");
+  const M = METRICS[metric];
+  const vals = {};
+  Object.entries(by).forEach(([lga, r]) => { const v = M.get(summarise(r)); if (!isNaN(v)) vals[lga] = v; });
+  const arr = Object.values(vals).sort((a, b) => a - b);
+  const breaks = arr.length ? [0.2, 0.4, 0.6, 0.8].map(q => arr[Math.min(arr.length - 1, Math.floor(q * arr.length))]) : [];
+  const colour = v => { let i = 0; while (i < breaks.length && v > breaks[i]) i++; return M.colours[i]; };
+  const sel = document.getElementById("f-lga").value;
+  if (geoLayer) geoLayer.remove();
+  geoLayer = L.geoJSON(GEO, {
+    style: f => { const v = vals[f.properties.lga];
+      return { fillColor: v === undefined ? "#d9d9d9" : colour(v), fillOpacity: 0.85,
+               color: f.properties.lga === sel ? COL.orange : "#ffffff", weight: f.properties.lga === sel ? 3 : 1 }; },
+    onEachFeature: (f, layer) => {
+      const lga = f.properties.lga, v = vals[lga];
+      const r = by[lga] || [];
+      layer.bindTooltip(`<strong>${lga}</strong><br>${v === undefined ? "Not surveyed / no records" : M.label + ": " + M.fmt(v) + "<br>Households: " + r.length}`, { sticky: true });
+      layer.on("click", () => { if (!by[lga]) return; const el = document.getElementById("f-lga"); el.value = el.value === lga ? "" : lga; render(); });
+    }
+  }).addTo(map);
+  if (!map._loaded) map.fitBounds(geoLayer.getBounds(), { padding: [10, 10] });
+  if (legend) legend.remove();
+  legend = L.control({ position: "bottomleft" });
+  legend.onAdd = () => {
+    const d = L.DomUtil.create("div", "legend");
+    let h = `<strong>${M.label}</strong><br>`;
+    if (arr.length) {
+      const edges = [arr[0], ...breaks, arr[arr.length - 1]];
+      for (let i = 0; i < 5; i++) h += `<i style="background:${M.colours[i]}"></i>${M.fmt(edges[i])} to ${M.fmt(edges[i + 1])}<br>`;
+    }
+    h += `<i style="background:#d9d9d9"></i>Not surveyed`;
+    d.innerHTML = h; return d; };
+  legend.addTo(map);
+}
+
+// ---------- charts
+const charts = {};
+function bar(id, cfg) { if (charts[id]) charts[id].destroy(); charts[id] = new Chart(document.getElementById(id), cfg); }
+const axisNGN = { ticks: { callback: v => "₦" + (v / 1000) + "k" }, grid: { color: "#eef2f5" } };
+
+function renderCharts(rows) {
+  const byLga = Object.entries(groupBy(rows, "lga")).map(([k, r]) => [k, summarise(r)]).sort((a, b) => b[1].after - a[1].after);
+  bar("c-lga", { type: "bar", data: { labels: byLga.map(x => x[0]), datasets: [
+      { label: "Before", data: byLga.map(x => x[1].before), backgroundColor: COL.teal },
+      { label: "After", data: byLga.map(x => x[1].after), backgroundColor: COL.orange } ] },
+    options: { indexAxis: "y", maintainAspectRatio: false, plugins: { legend: { position: "bottom" },
+      tooltip: { callbacks: { label: c => c.dataset.label + ": " + NGN(c.raw) } } }, scales: { x: axisNGN, y: { grid: { display: false } } } } });
+
+  const byT = Object.entries(groupBy(rows, "training_received")).map(([k, r]) => [k, summarise(r)]).sort((a, b) => b[1].gain - a[1].gain);
+  bar("c-training", { type: "bar", data: { labels: byT.map(x => x[0]), datasets: [
+      { label: "Average gain", data: byT.map(x => x[1].gain), backgroundColor: COL.green } ] },
+    options: { indexAxis: "y", maintainAspectRatio: false, plugins: { legend: { display: false },
+      tooltip: { callbacks: { label: c => NGN(c.raw) + " (" + byT[c.dataIndex][1].n + " households)" } } }, scales: { x: axisNGN, y: { grid: { display: false } } } } });
+
+  const byV = Object.entries(groupBy(rows, "vulnerability_group")).map(([k, r]) => [k, summarise(r)]);
+  bar("c-vuln", { type: "bar", data: { labels: byV.map(x => x[0]), datasets: [
+      { label: "Income increased", data: byV.map(x => x[1].inc), backgroundColor: COL.teal },
+      { label: "On a safety net", data: byV.map(x => x[1].safety), backgroundColor: COL.orange } ] },
+    options: { maintainAspectRatio: false, plugins: { legend: { position: "bottom" }, tooltip: { callbacks: { label: c => c.dataset.label + ": " + PCT(c.raw) } } },
+      scales: { y: { max: 1, ticks: { callback: v => v * 100 + "%" }, grid: { color: "#eef2f5" } }, x: { grid: { display: false }, ticks: { autoSkip: false, maxRotation: 35 } } } } });
+
+  const resolved = rows.filter(d => d.complaint_resolved === "Yes").length;
+  const open = rows.filter(d => d.complaint_submitted === "Yes" && d.complaint_resolved === "No").length;
+  const none = rows.filter(d => d.complaint_submitted === "No").length;
+  bar("c-complaints", { type: "doughnut", data: { labels: ["Resolved", "Open", "No complaint"], datasets: [
+      { data: [resolved, open, none], backgroundColor: [COL.green, COL.red, "#cfd8de"] } ] },
+    options: { maintainAspectRatio: false, cutout: "58%", plugins: { legend: { position: "bottom" } } } });
+}
+
+// ---------- table
+let sortKey = "households", sortDir = -1;
+function renderTable(rows) {
+  const cols = [["lga","LGA"],["households","Households"],["before","Avg before"],["after","Avg after"],["pct","Change %"],["inc","Income up %"],["safety","Safety net %"],["submitted","Complaints"],["resolved","Resolved %"]];
+  const data = Object.entries(groupBy(rows, "lga")).map(([lga, r]) => { const s = summarise(r);
+    return { lga, households: s.n, before: s.before, after: s.after, pct: (s.after - s.before) / s.before, inc: s.inc, safety: s.safety, submitted: s.submitted, resolved: s.resolved }; });
+  data.sort((a, b) => { const x = a[sortKey], y = b[sortKey]; return (typeof x === "string" ? x.localeCompare(y) : ((isNaN(x) ? -1 : x) - (isNaN(y) ? -1 : y))) * sortDir; });
+  const f = { before: NGN, after: NGN, pct: PCT, inc: PCT, safety: PCT, resolved: PCT };
+  const t = document.getElementById("tbl");
+  t.innerHTML = "<thead><tr>" + cols.map(([k, l]) => `<th data-k="${k}">${l}${k === sortKey ? (sortDir > 0 ? " ▲" : " ▼") : ""}</th>`).join("") + "</tr></thead><tbody>" +
+    data.map(d => "<tr>" + cols.map(([k]) => `<td>${f[k] ? f[k](d[k]) : d[k]}</td>`).join("") + "</tr>").join("") + "</tbody>";
+  t.querySelectorAll("th").forEach(th => th.onclick = () => { const k = th.dataset.k; sortDir = sortKey === k ? -sortDir : -1; sortKey = k; renderTable(current()); });
+}
+
+function render() {
+  const rows = current();
+  document.getElementById("count").textContent = `${rows.length} of ${DATA.length} households shown`;
+  renderKpis(summarise(rows));
+  renderMap();
+  renderCharts(rows);
+  renderTable(rows);
+}
+render();
+</script>
+</body>
+</html>

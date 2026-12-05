@@ -1,0 +1,78 @@
+respondent_id,field,issue,value_before,value_after,action
+(header),Respondent ID,Column header held an ID value,RH1001,Respondent ID,Renamed column
+RH1060,sex,Inconsistent code,F,Female,Recoded
+RH1120,disability_status,Inconsistent code,Y,Yes,Recoded
+RH1140,social_safety_net_enrolled,Inconsistent code,Y,Yes,Recoded
+RH1130,training_received,Inconsistent code,Business skill,Business Skills,Recoded
+RH1025,lga,Inconsistent code,Birnin Kebiby,Birnin Kebbi,Recoded
+RH1090,lga,Inconsistent code,Jegga,Jega,Recoded
+RH1005,respondent_id,Duplicate ID on a different household,RH1005,RH1005-B,"Kept record, suffixed ID, flagged for field verification"
+RH1040,respondent_id,Duplicate ID on a different household,RH1040,RH1040-B,"Kept record, suffixed ID, flagged for field verification"
+RH1018,household_id,Household ID used twice in different LGAs,HH520,HH520,"Kept, flagged for field verification"
+RH1020,household_id,Household ID used twice in different LGAs,HH520,HH520,"Kept, flagged for field verification"
+RH1075,age,Age outside 18-100,145.0,,Set to missing
+RH1100,age,Missing age,,,Left missing
+RH1040,ward,Missing value,,Not recorded,Filled with label
+RH1110,vulnerability_group,Missing value,,Not recorded,Filled with label
+RH1002,complaint_resolved,Resolved = Yes but no complaint submitted,Yes,Not applicable,Recoded (skip logic)
+RH1008,complaint_resolved,Resolved = Yes but no complaint submitted,Yes,Not applicable,Recoded (skip logic)
+RH1014,complaint_resolved,Resolved = Yes but no complaint submitted,Yes,Not applicable,Recoded (skip logic)
+RH1020,complaint_resolved,Resolved = Yes but no complaint submitted,Yes,Not applicable,Recoded (skip logic)
+RH1031,complaint_resolved,Resolved = Yes but no complaint submitted,Yes,Not applicable,Recoded (skip logic)
+RH1042,complaint_resolved,Resolved = Yes but no complaint submitted,Yes,Not applicable,Recoded (skip logic)
+RH1044,complaint_resolved,Resolved = Yes but no complaint submitted,Yes,Not applicable,Recoded (skip logic)
+RH1045,complaint_resolved,Resolved = Yes but no complaint submitted,Yes,Not applicable,Recoded (skip logic)
+RH1046,complaint_resolved,Resolved = Yes but no complaint submitted,Yes,Not applicable,Recoded (skip logic)
+RH1049,complaint_resolved,Resolved = Yes but no complaint submitted,Yes,Not applicable,Recoded (skip logic)
+RH1057,complaint_resolved,Resolved = Yes but no complaint submitted,Yes,Not applicable,Recoded (skip logic)
+RH1060,complaint_resolved,Resolved = Yes but no complaint submitted,Yes,Not applicable,Recoded (skip logic)
+RH1062,complaint_resolved,Resolved = Yes but no complaint submitted,Yes,Not applicable,Recoded (skip logic)
+RH1066,complaint_resolved,Resolved = Yes but no complaint submitted,Yes,Not applicable,Recoded (skip logic)
+RH1067,complaint_resolved,Resolved = Yes but no complaint submitted,Yes,Not applicable,Recoded (skip logic)
+RH1072,complaint_resolved,Resolved = Yes but no complaint submitted,Yes,Not applicable,Recoded (skip logic)
+RH1073,complaint_resolved,Resolved = Yes but no complaint submitted,Yes,Not applicable,Recoded (skip logic)
+RH1082,complaint_resolved,Resolved = Yes but no complaint submitted,Yes,Not applicable,Recoded (skip logic)
+RH1084,complaint_resolved,Resolved = Yes but no complaint submitted,Yes,Not applicable,Recoded (skip logic)
+RH1085,complaint_resolved,Resolved = Yes but no complaint submitted,Yes,Not applicable,Recoded (skip logic)
+RH1092,complaint_resolved,Resolved = Yes but no complaint submitted,Yes,Not applicable,Recoded (skip logic)
+RH1094,complaint_resolved,Resolved = Yes but no complaint submitted,Yes,Not applicable,Recoded (skip logic)
+RH1103,complaint_resolved,Resolved = Yes but no complaint submitted,Yes,Not applicable,Recoded (skip logic)
+RH1111,complaint_resolved,Resolved = Yes but no complaint submitted,Yes,Not applicable,Recoded (skip logic)
+RH1116,complaint_resolved,Resolved = Yes but no complaint submitted,Yes,Not applicable,Recoded (skip logic)
+RH1117,complaint_resolved,Resolved = Yes but no complaint submitted,Yes,Not applicable,Recoded (skip logic)
+RH1138,complaint_resolved,Resolved = Yes but no complaint submitted,Yes,Not applicable,Recoded (skip logic)
+RH1144,complaint_resolved,Resolved = Yes but no complaint submitted,Yes,Not applicable,Recoded (skip logic)
+RH1145,complaint_resolved,Resolved = Yes but no complaint submitted,Yes,Not applicable,Recoded (skip logic)
+RH1146,complaint_resolved,Resolved = Yes but no complaint submitted,Yes,Not applicable,Recoded (skip logic)
+RH1148,complaint_resolved,Resolved = Yes but no complaint submitted,Yes,Not applicable,Recoded (skip logic)
+RH1150,complaint_resolved,Resolved = Yes but no complaint submitted,Yes,Not applicable,Recoded (skip logic)
+RH1151,complaint_resolved,Resolved = Yes but no complaint submitted,Yes,Not applicable,Recoded (skip logic)
+RH1003,vulnerability_group,Male respondent in a women-only group,Women,Women,"Kept, flagged for field verification"
+RH1018,vulnerability_group,Male respondent in a women-only group,Female-headed household,Female-headed household,"Kept, flagged for field verification"
+RH1022,vulnerability_group,Male respondent in a women-only group,Women,Women,"Kept, flagged for field verification"
+RH1033,vulnerability_group,Male respondent in a women-only group,Female-headed household,Female-headed household,"Kept, flagged for field verification"
+RH1037,vulnerability_group,Male respondent in a women-only group,Women,Women,"Kept, flagged for field verification"
+RH1038,vulnerability_group,Male respondent in a women-only group,Female-headed household,Female-headed household,"Kept, flagged for field verification"
+RH1043,vulnerability_group,Male respondent in a women-only group,Women,Women,"Kept, flagged for field verification"
+RH1047,vulnerability_group,Male respondent in a women-only group,Female-headed household,Female-headed household,"Kept, flagged for field verification"
+RH1048,vulnerability_group,Male respondent in a women-only group,Female-headed household,Female-headed household,"Kept, flagged for field verification"
+RH1052,vulnerability_group,Male respondent in a women-only group,Female-headed household,Female-headed household,"Kept, flagged for field verification"
+RH1053,vulnerability_group,Male respondent in a women-only group,Female-headed household,Female-headed household,"Kept, flagged for field verification"
+RH1065,vulnerability_group,Male respondent in a women-only group,Women,Women,"Kept, flagged for field verification"
+RH1072,vulnerability_group,Male respondent in a women-only group,Women,Women,"Kept, flagged for field verification"
+RH1073,vulnerability_group,Male respondent in a women-only group,Women,Women,"Kept, flagged for field verification"
+RH1080,vulnerability_group,Male respondent in a women-only group,Women,Women,"Kept, flagged for field verification"
+RH1088,vulnerability_group,Male respondent in a women-only group,Women,Women,"Kept, flagged for field verification"
+RH1094,vulnerability_group,Male respondent in a women-only group,Women,Women,"Kept, flagged for field verification"
+RH1103,vulnerability_group,Male respondent in a women-only group,Female-headed household,Female-headed household,"Kept, flagged for field verification"
+RH1115,vulnerability_group,Male respondent in a women-only group,Female-headed household,Female-headed household,"Kept, flagged for field verification"
+RH1122,vulnerability_group,Male respondent in a women-only group,Female-headed household,Female-headed household,"Kept, flagged for field verification"
+RH1124,vulnerability_group,Male respondent in a women-only group,Women,Women,"Kept, flagged for field verification"
+RH1129,vulnerability_group,Male respondent in a women-only group,Women,Women,"Kept, flagged for field verification"
+RH1137,vulnerability_group,Male respondent in a women-only group,Women,Women,"Kept, flagged for field verification"
+RH1020,income_after_ngn,Income fell after the programme,55321,52642,"Kept (plausible), flagged for follow-up"
+RH1074,income_after_ngn,Income fell after the programme,56757,55817,"Kept (plausible), flagged for follow-up"
+RH1080,income_after_ngn,Income fell after the programme,58037,56366,"Kept (plausible), flagged for follow-up"
+RH1124,income_after_ngn,Income fell after the programme,32172,30214,"Kept (plausible), flagged for follow-up"
+RH1128,income_after_ngn,Income fell after the programme,65030,62397,"Kept (plausible), flagged for follow-up"
+RH1150,income_after_ngn,Income fell after the programme,77571,77159,"Kept (plausible), flagged for follow-up"

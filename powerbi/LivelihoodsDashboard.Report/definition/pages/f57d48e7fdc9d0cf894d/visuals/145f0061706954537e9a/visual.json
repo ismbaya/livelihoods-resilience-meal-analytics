@@ -1,0 +1,172 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.4.0/schema.json",
+  "name": "145f0061706954537e9a",
+  "position": {
+    "x": 20,
+    "y": 150,
+    "z": 2000,
+    "width": 1240,
+    "height": 560,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "households"
+                    }
+                  },
+                  "Property": "respondent_id"
+                }
+              },
+              "queryRef": "households.respondent_id",
+              "nativeQueryRef": "respondent_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "households"
+                    }
+                  },
+                  "Property": "household_id"
+                }
+              },
+              "queryRef": "households.household_id",
+              "nativeQueryRef": "household_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "households"
+                    }
+                  },
+                  "Property": "lga"
+                }
+              },
+              "queryRef": "households.lga",
+              "nativeQueryRef": "lga"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "households"
+                    }
+                  },
+                  "Property": "sex"
+                }
+              },
+              "queryRef": "households.sex",
+              "nativeQueryRef": "sex"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "households"
+                    }
+                  },
+                  "Property": "vulnerability_group"
+                }
+              },
+              "queryRef": "households.vulnerability_group",
+              "nativeQueryRef": "vulnerability_group"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "households"
+                    }
+                  },
+                  "Property": "age"
+                }
+              },
+              "queryRef": "households.age",
+              "nativeQueryRef": "age"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "households"
+                    }
+                  },
+                  "Property": "flag_household_id_duplicate"
+                }
+              },
+              "queryRef": "households.flag_household_id_duplicate",
+              "nativeQueryRef": "flag_household_id_duplicate"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "households"
+                    }
+                  },
+                  "Property": "flag_sex_group_mismatch"
+                }
+              },
+              "queryRef": "households.flag_sex_group_mismatch",
+              "nativeQueryRef": "flag_sex_group_mismatch"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "households"
+                    }
+                  },
+                  "Property": "complaint_resolved"
+                }
+              },
+              "queryRef": "households.complaint_resolved",
+              "nativeQueryRef": "complaint_resolved"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Records flagged for field verification'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

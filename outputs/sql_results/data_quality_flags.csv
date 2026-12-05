@@ -1,0 +1,5 @@
+check_name,records
+Household ID used twice,2
+Male respondent in women-only group,23
+Age missing or out of range,2
+Respondent ID suffixed (duplicate),2

@@ -1,0 +1,151 @@
+respondent_id,respondent_id_original,household_id,state,lga,ward,community,sex,age,age_group,vulnerability_group,disability_status,training_received,social_safety_net_enrolled,income_before_ngn,income_after_ngn,income_change_ngn,income_change_pct,income_increased,complaint_submitted,complaint_resolved,flag_household_id_duplicate,flag_sex_group_mismatch
+RH1002,RH1002,HH502,Kebbi,Koko/Besse,South,Badariya,Male,56,50-59,Older person,No,Financial Literacy,No,40613,58550,17937,44.2,Yes,No,Not applicable,No,No
+RH1003,RH1003,HH503,Kebbi,Argungu,Central,Makuku,Male,46,36-49,Women,No,VSLA,Yes,25332,62584,37252,147.1,Yes,No,Not applicable,No,Yes
+RH1004,RH1004,HH504,Kebbi,Yauri,North,Badariya,Female,23,18-24,Older person,No,VSLA,No,70568,90940,20372,28.9,Yes,Yes,No,No,No
+RH1005,RH1005,HH505,Kebbi,Dandi,West,Bena,Female,23,18-24,Person with disability,No,Climate-smart Agriculture,No,28242,71829,43587,154.3,Yes,No,Not applicable,No,No
+RH1006,RH1006,HH506,Kebbi,Zuru,North,Bena,Male,54,50-59,Youth,Yes,Climate-smart Agriculture,Yes,93767,107717,13950,14.9,Yes,No,Not applicable,No,No
+RH1007,RH1007,HH507,Kebbi,Birnin Kebbi,Central,Bena,Female,63,60+,Older person,No,Financial Literacy,No,43666,72261,28595,65.5,Yes,No,Not applicable,No,No
+RH1008,RH1008,HH508,Kebbi,Birnin Kebbi,West,Makuku,Male,20,18-24,Youth,No,Financial Literacy,No,77684,103065,25381,32.7,Yes,No,Not applicable,No,No
+RH1009,RH1009,HH509,Kebbi,Kalgo,North,Bena,Female,53,50-59,Women,No,VSLA,No,59093,101486,42393,71.7,Yes,Yes,No,No,No
+RH1005-B,RH1005,HH510,Kebbi,Yauri,South,Makuku,Female,29,25-35,Person with disability,No,Climate-smart Agriculture,No,115352,159309,43957,38.1,Yes,No,Not applicable,No,No
+RH1011,RH1011,HH511,Kebbi,Suru,North,Kangiwa,Female,18,18-24,Women,Yes,Business Skills,Yes,37669,47421,9752,25.9,Yes,Yes,Yes,No,No
+RH1012,RH1012,HH512,Kebbi,Aleiro,South,Makuku,Female,27,25-35,Women,No,Financial Literacy,No,40835,78537,37702,92.3,Yes,Yes,Yes,No,No
+RH1013,RH1013,HH513,Kebbi,Augie,South,Makuku,Male,44,36-49,Youth,Yes,Financial Literacy,No,86994,122524,35530,40.8,Yes,No,Not applicable,No,No
+RH1014,RH1014,HH514,Kebbi,Yauri,East,Rafin Atiku,Male,24,18-24,Person with disability,Yes,Climate-smart Agriculture,No,44468,75548,31080,69.9,Yes,No,Not applicable,No,No
+RH1015,RH1015,HH515,Kebbi,Kalgo,West,Makuku,Female,38,36-49,Women,No,Business Skills,Yes,28353,58801,30448,107.4,Yes,Yes,Yes,No,No
+RH1016,RH1016,HH516,Kebbi,Dandi,North,Kokani,Male,53,50-59,Person with disability,Yes,Farmer Field School,Yes,81833,119684,37851,46.3,Yes,Yes,Yes,No,No
+RH1017,RH1017,HH517,Kebbi,Birnin Kebbi,North,Ambursa,Male,59,50-59,Older person,Yes,Financial Literacy,Yes,84221,123219,38998,46.3,Yes,Yes,Yes,No,No
+RH1018,RH1018,HH520,Kebbi,Jega,South,Rafin Atiku,Male,42,36-49,Female-headed household,Yes,VSLA,Yes,76114,90992,14878,19.5,Yes,No,Not applicable,Yes,Yes
+RH1019,RH1019,HH519,Kebbi,Bunza,North,Kangiwa,Female,51,50-59,Person with disability,No,Climate-smart Agriculture,No,90221,114466,24245,26.9,Yes,Yes,Yes,No,No
+RH1020,RH1020,HH520,Kebbi,Argungu,North,Gulumbe,Female,52,50-59,Youth,Yes,VSLA,Yes,55321,52642,-2679,-4.8,No,No,Not applicable,Yes,No
+RH1021,RH1021,HH521,Kebbi,Suru,West,Kokani,Female,54,50-59,Female-headed household,Yes,Climate-smart Agriculture,No,39377,77060,37683,95.7,Yes,Yes,No,No,No
+RH1022,RH1022,HH522,Kebbi,Shanga,Central,Gulumbe,Male,59,50-59,Women,No,VSLA,Yes,47449,51398,3949,8.3,Yes,No,Not applicable,No,Yes
+RH1023,RH1023,HH523,Kebbi,Bunza,Central,Ambursa,Female,67,60+,Female-headed household,No,Climate-smart Agriculture,Yes,46153,60248,14095,30.5,Yes,Yes,Yes,No,No
+RH1024,RH1024,HH524,Kebbi,Argungu,Central,Gulumbe,Female,67,60+,Person with disability,Yes,Business Skills,No,28011,45321,17310,61.8,Yes,Yes,No,No,No
+RH1025,RH1025,HH525,Kebbi,Birnin Kebbi,West,Makuku,Female,36,36-49,Female-headed household,Yes,Business Skills,Yes,80852,122149,41297,51.1,Yes,No,Not applicable,No,No
+RH1026,RH1026,HH526,Kebbi,Yauri,Central,Makuku,Female,38,36-49,Older person,Yes,Financial Literacy,No,62952,107604,44652,70.9,Yes,Yes,Yes,No,No
+RH1027,RH1027,HH527,Kebbi,Augie,South,Badariya,Male,20,18-24,Youth,No,Financial Literacy,No,119591,123970,4379,3.7,Yes,Yes,No,No,No
+RH1028,RH1028,HH528,Kebbi,Dandi,North,Rafin Atiku,Female,33,25-35,Person with disability,Yes,Farmer Field School,Yes,100776,106053,5277,5.2,Yes,Yes,No,No,No
+RH1029,RH1029,HH529,Kebbi,Birnin Kebbi,Central,Ambursa,Female,52,50-59,Person with disability,No,VSLA,No,58419,65097,6678,11.4,Yes,Yes,Yes,No,No
+RH1030,RH1030,HH530,Kebbi,Aleiro,South,Makuku,Female,58,50-59,Older person,No,Climate-smart Agriculture,Yes,48501,81741,33240,68.5,Yes,Yes,No,No,No
+RH1031,RH1031,HH531,Kebbi,Shanga,South,Kangiwa,Female,63,60+,Female-headed household,Yes,Financial Literacy,No,32641,44179,11538,35.3,Yes,No,Not applicable,No,No
+RH1032,RH1032,HH532,Kebbi,Kalgo,North,Bena,Female,30,25-35,Youth,No,Farmer Field School,No,74116,94650,20534,27.7,Yes,Yes,No,No,No
+RH1033,RH1033,HH533,Kebbi,Jega,Central,Kangiwa,Male,37,36-49,Female-headed household,No,Farmer Field School,Yes,93580,136609,43029,46.0,Yes,Yes,Yes,No,Yes
+RH1034,RH1034,HH534,Kebbi,Bunza,South,Ambursa,Female,42,36-49,Older person,Yes,Financial Literacy,Yes,116173,151340,35167,30.3,Yes,Yes,Yes,No,No
+RH1035,RH1035,HH535,Kebbi,Koko/Besse,West,Makuku,Male,65,60+,Older person,Yes,Farmer Field School,No,76014,94877,18863,24.8,Yes,No,Not applicable,No,No
+RH1036,RH1036,HH536,Kebbi,Jega,East,Ambursa,Female,45,36-49,Female-headed household,Yes,Financial Literacy,Yes,71821,77603,5782,8.1,Yes,Yes,No,No,No
+RH1037,RH1037,HH537,Kebbi,Augie,Central,Badariya,Male,41,36-49,Women,No,VSLA,Yes,95660,102146,6486,6.8,Yes,Yes,Yes,No,Yes
+RH1038,RH1038,HH538,Kebbi,Dandi,North,Badariya,Male,42,36-49,Female-headed household,No,Climate-smart Agriculture,No,41583,45547,3964,9.5,Yes,No,Not applicable,No,Yes
+RH1039,RH1039,HH539,Kebbi,Koko/Besse,East,Gulumbe,Female,55,50-59,Female-headed household,Yes,Climate-smart Agriculture,Yes,40851,74262,33411,81.8,Yes,No,Not applicable,No,No
+RH1040,RH1040,HH540,Kebbi,Birnin Kebbi,Not recorded,Gulumbe,Female,50,50-59,Older person,No,VSLA,No,59773,100164,40391,67.6,Yes,No,Not applicable,No,No
+RH1041,RH1041,HH541,Kebbi,Yauri,North,Kokani,Female,66,60+,Female-headed household,No,Financial Literacy,No,48166,58042,9876,20.5,Yes,Yes,Yes,No,No
+RH1042,RH1042,HH542,Kebbi,Shanga,East,Rafin Atiku,Female,39,36-49,Women,No,VSLA,No,82890,117020,34130,41.2,Yes,No,Not applicable,No,No
+RH1043,RH1043,HH543,Kebbi,Bunza,East,Gulumbe,Male,53,50-59,Women,No,VSLA,No,96449,134531,38082,39.5,Yes,No,Not applicable,No,Yes
+RH1044,RH1044,HH544,Kebbi,Suru,West,Rafin Atiku,Female,24,18-24,Person with disability,Yes,Business Skills,No,27846,60873,33027,118.6,Yes,No,Not applicable,No,No
+RH1045,RH1045,HH545,Kebbi,Augie,Central,Makuku,Female,26,25-35,Female-headed household,No,Business Skills,No,77397,121873,44476,57.5,Yes,No,Not applicable,No,No
+RH1046,RH1046,HH546,Kebbi,Shanga,Central,Makuku,Female,19,18-24,Youth,No,Financial Literacy,No,29914,41323,11409,38.1,Yes,No,Not applicable,No,No
+RH1047,RH1047,HH547,Kebbi,Birnin Kebbi,South,Ambursa,Male,27,25-35,Female-headed household,Yes,Business Skills,Yes,97845,140224,42379,43.3,Yes,Yes,No,No,Yes
+RH1048,RH1048,HH548,Kebbi,Jega,South,Kangiwa,Male,19,18-24,Female-headed household,No,Climate-smart Agriculture,Yes,36047,70246,34199,94.9,Yes,Yes,No,No,Yes
+RH1049,RH1049,HH549,Kebbi,Dandi,West,Gulumbe,Female,56,50-59,Person with disability,No,Business Skills,No,111230,151683,40453,36.4,Yes,No,Not applicable,No,No
+RH1050,RH1050,HH550,Kebbi,Augie,Central,Bena,Female,34,25-35,Person with disability,Yes,VSLA,No,109357,138469,29112,26.6,Yes,No,Not applicable,No,No
+RH1051,RH1051,HH551,Kebbi,Aleiro,North,Badariya,Female,48,36-49,Older person,Yes,Financial Literacy,No,53612,88737,35125,65.5,Yes,No,Not applicable,No,No
+RH1052,RH1052,HH552,Kebbi,Dandi,East,Badariya,Male,66,60+,Female-headed household,No,Climate-smart Agriculture,Yes,111580,130836,19256,17.3,Yes,Yes,No,No,Yes
+RH1053,RH1053,HH553,Kebbi,Jega,South,Kangiwa,Male,68,60+,Female-headed household,No,Farmer Field School,No,56574,67314,10740,19.0,Yes,No,Not applicable,No,Yes
+RH1054,RH1054,HH554,Kebbi,Suru,South,Kokani,Male,56,50-59,Older person,Yes,Farmer Field School,Yes,94822,132142,37320,39.4,Yes,Yes,Yes,No,No
+RH1040-B,RH1040,HH555,Kebbi,Zuru,East,Kangiwa,Female,52,50-59,Female-headed household,Yes,Business Skills,Yes,61748,78365,16617,26.9,Yes,Yes,Yes,No,No
+RH1056,RH1056,HH556,Kebbi,Augie,North,Bena,Male,37,36-49,Youth,No,Financial Literacy,Yes,49331,90890,41559,84.2,Yes,No,Not applicable,No,No
+RH1057,RH1057,HH557,Kebbi,Augie,South,Ambursa,Female,18,18-24,Women,Yes,VSLA,No,45318,63584,18266,40.3,Yes,No,Not applicable,No,No
+RH1058,RH1058,HH558,Kebbi,Birnin Kebbi,Central,Rafin Atiku,Female,30,25-35,Youth,Yes,Farmer Field School,No,46470,76451,29981,64.5,Yes,Yes,No,No,No
+RH1059,RH1059,HH559,Kebbi,Zuru,North,Rafin Atiku,Female,41,36-49,Youth,No,Business Skills,No,45776,77894,32118,70.2,Yes,Yes,Yes,No,No
+RH1060,RH1060,HH560,Kebbi,Yauri,Central,Gulumbe,Female,25,25-35,Youth,Yes,Business Skills,Yes,50617,55209,4592,9.1,Yes,No,Not applicable,No,No
+RH1061,RH1061,HH561,Kebbi,Shanga,West,Makuku,Female,43,36-49,Women,No,Financial Literacy,No,96683,103177,6494,6.7,Yes,No,Not applicable,No,No
+RH1062,RH1062,HH562,Kebbi,Argungu,East,Kokani,Female,47,36-49,Person with disability,Yes,Financial Literacy,No,88985,95025,6040,6.8,Yes,No,Not applicable,No,No
+RH1063,RH1063,HH563,Kebbi,Dandi,South,Badariya,Female,36,36-49,Women,Yes,Financial Literacy,Yes,85422,113129,27707,32.4,Yes,Yes,No,No,No
+RH1064,RH1064,HH564,Kebbi,Jega,South,Bena,Female,52,50-59,Women,Yes,VSLA,Yes,98974,103104,4130,4.2,Yes,Yes,Yes,No,No
+RH1065,RH1065,HH565,Kebbi,Augie,South,Makuku,Male,20,18-24,Women,Yes,VSLA,Yes,76358,79378,3020,4.0,Yes,No,Not applicable,No,Yes
+RH1066,RH1066,HH566,Kebbi,Suru,North,Kokani,Female,33,25-35,Older person,No,Business Skills,Yes,56720,74839,18119,31.9,Yes,No,Not applicable,No,No
+RH1067,RH1067,HH567,Kebbi,Kalgo,East,Badariya,Female,55,50-59,Person with disability,No,Financial Literacy,Yes,103078,112155,9077,8.8,Yes,No,Not applicable,No,No
+RH1068,RH1068,HH568,Kebbi,Aleiro,South,Bena,Male,36,36-49,Youth,No,VSLA,No,75426,120282,44856,59.5,Yes,Yes,No,No,No
+RH1069,RH1069,HH569,Kebbi,Augie,South,Badariya,Female,69,60+,Youth,Yes,Financial Literacy,Yes,103933,135012,31079,29.9,Yes,No,Not applicable,No,No
+RH1070,RH1070,HH570,Kebbi,Yauri,North,Rafin Atiku,Male,33,25-35,Youth,Yes,VSLA,Yes,39556,43480,3924,9.9,Yes,No,Not applicable,No,No
+RH1071,RH1071,HH571,Kebbi,Augie,Central,Kokani,Male,46,36-49,Older person,Yes,VSLA,No,36082,49816,13734,38.1,Yes,Yes,Yes,No,No
+RH1072,RH1072,HH572,Kebbi,Kalgo,Central,Makuku,Male,28,25-35,Women,No,Farmer Field School,Yes,110253,149930,39677,36.0,Yes,No,Not applicable,No,Yes
+RH1073,RH1073,HH573,Kebbi,Argungu,South,Kangiwa,Male,49,36-49,Women,No,Farmer Field School,No,86785,100781,13996,16.1,Yes,No,Not applicable,No,Yes
+RH1074,RH1074,HH574,Kebbi,Aleiro,North,Rafin Atiku,Male,46,36-49,Older person,Yes,Farmer Field School,Yes,56757,55817,-940,-1.7,No,Yes,Yes,No,No
+RH1075,RH1075,HH575,Kebbi,Jega,West,Kangiwa,Female,,,Women,No,Climate-smart Agriculture,Yes,91171,110262,19091,20.9,Yes,Yes,No,No,No
+RH1076,RH1076,HH576,Kebbi,Shanga,West,Kangiwa,Female,53,50-59,Women,Yes,Climate-smart Agriculture,No,115890,122653,6763,5.8,Yes,Yes,No,No,No
+RH1077,RH1077,HH577,Kebbi,Shanga,South,Gulumbe,Female,23,18-24,Older person,Yes,VSLA,Yes,107479,131914,24435,22.7,Yes,Yes,No,No,No
+RH1078,RH1078,HH578,Kebbi,Maiyama,South,Kangiwa,Female,65,60+,Older person,Yes,Climate-smart Agriculture,No,57080,73985,16905,29.6,Yes,Yes,No,No,No
+RH1079,RH1079,HH579,Kebbi,Birnin Kebbi,North,Kangiwa,Female,25,25-35,Women,Yes,Climate-smart Agriculture,No,102320,105682,3362,3.3,Yes,Yes,No,No,No
+RH1080,RH1080,HH580,Kebbi,Kalgo,South,Makuku,Male,42,36-49,Women,No,Financial Literacy,Yes,58037,56366,-1671,-2.9,No,Yes,Yes,No,Yes
+RH1081,RH1081,HH581,Kebbi,Yauri,Central,Rafin Atiku,Female,46,36-49,Person with disability,No,VSLA,No,67567,93654,26087,38.6,Yes,No,Not applicable,No,No
+RH1082,RH1082,HH582,Kebbi,Zuru,East,Badariya,Male,31,25-35,Youth,No,Business Skills,Yes,63855,81377,17522,27.4,Yes,No,Not applicable,No,No
+RH1083,RH1083,HH583,Kebbi,Jega,East,Gulumbe,Female,31,25-35,Older person,No,Financial Literacy,No,38304,50367,12063,31.5,Yes,No,Not applicable,No,No
+RH1084,RH1084,HH584,Kebbi,Augie,South,Makuku,Male,65,60+,Older person,Yes,VSLA,Yes,84264,97160,12896,15.3,Yes,No,Not applicable,No,No
+RH1085,RH1085,HH585,Kebbi,Shanga,North,Ambursa,Female,65,60+,Women,No,Financial Literacy,No,83304,104890,21586,25.9,Yes,No,Not applicable,No,No
+RH1086,RH1086,HH586,Kebbi,Koko/Besse,South,Makuku,Female,40,36-49,Person with disability,Yes,Climate-smart Agriculture,No,115592,153842,38250,33.1,Yes,No,Not applicable,No,No
+RH1087,RH1087,HH587,Kebbi,Zuru,East,Rafin Atiku,Female,65,60+,Women,Yes,Farmer Field School,Yes,106633,127501,20868,19.6,Yes,Yes,No,No,No
+RH1088,RH1088,HH588,Kebbi,Kalgo,East,Rafin Atiku,Male,41,36-49,Women,Yes,Climate-smart Agriculture,Yes,105972,128766,22794,21.5,Yes,Yes,No,No,Yes
+RH1089,RH1089,HH589,Kebbi,Maiyama,West,Badariya,Female,33,25-35,Female-headed household,No,Climate-smart Agriculture,Yes,41138,68111,26973,65.6,Yes,Yes,No,No,No
+RH1090,RH1090,HH590,Kebbi,Jega,North,Badariya,Male,70,60+,Youth,No,VSLA,Yes,111360,118235,6875,6.2,Yes,Yes,Yes,No,No
+RH1091,RH1091,HH591,Kebbi,Augie,North,Bena,Male,53,50-59,Person with disability,Yes,Climate-smart Agriculture,Yes,70407,82919,12512,17.8,Yes,No,Not applicable,No,No
+RH1092,RH1092,HH592,Kebbi,Kalgo,Central,Bena,Female,40,36-49,Women,Yes,Business Skills,Yes,33220,59173,25953,78.1,Yes,No,Not applicable,No,No
+RH1093,RH1093,HH593,Kebbi,Koko/Besse,South,Kokani,Female,24,18-24,Female-headed household,Yes,Climate-smart Agriculture,Yes,58520,102238,43718,74.7,Yes,No,Not applicable,No,No
+RH1094,RH1094,HH594,Kebbi,Suru,East,Gulumbe,Male,44,36-49,Women,No,VSLA,No,81970,85676,3706,4.5,Yes,No,Not applicable,No,Yes
+RH1095,RH1095,HH595,Kebbi,Augie,South,Rafin Atiku,Female,20,18-24,Older person,No,Financial Literacy,No,104277,135601,31324,30.0,Yes,No,Not applicable,No,No
+RH1096,RH1096,HH596,Kebbi,Suru,South,Bena,Male,40,36-49,Older person,No,VSLA,No,59157,69784,10627,18.0,Yes,Yes,Yes,No,No
+RH1097,RH1097,HH597,Kebbi,Maiyama,South,Gulumbe,Female,64,60+,Women,No,Business Skills,No,25253,35234,9981,39.5,Yes,No,Not applicable,No,No
+RH1098,RH1098,HH598,Kebbi,Dandi,North,Bena,Female,54,50-59,Person with disability,No,Climate-smart Agriculture,No,113556,117535,3979,3.5,Yes,No,Not applicable,No,No
+RH1099,RH1099,HH599,Kebbi,Aleiro,West,Rafin Atiku,Female,20,18-24,Older person,Yes,VSLA,Yes,57910,86354,28444,49.1,Yes,Yes,No,No,No
+RH1100,RH1100,HH600,Kebbi,Jega,West,Makuku,Male,,,Youth,Yes,Climate-smart Agriculture,Yes,81591,95736,14145,17.3,Yes,Yes,Yes,No,No
+RH1101,RH1101,HH601,Kebbi,Zuru,South,Bena,Male,61,60+,Older person,Yes,VSLA,Yes,117895,138954,21059,17.9,Yes,Yes,No,No,No
+RH1102,RH1102,HH602,Kebbi,Suru,Central,Badariya,Male,55,50-59,Person with disability,Yes,Farmer Field School,No,55065,59703,4638,8.4,Yes,Yes,No,No,No
+RH1103,RH1103,HH603,Kebbi,Koko/Besse,North,Kokani,Male,44,36-49,Female-headed household,Yes,VSLA,Yes,78602,99916,21314,27.1,Yes,No,Not applicable,No,Yes
+RH1104,RH1104,HH604,Kebbi,Maiyama,North,Bena,Female,58,50-59,Youth,Yes,VSLA,Yes,33979,60692,26713,78.6,Yes,Yes,No,No,No
+RH1105,RH1105,HH605,Kebbi,Suru,North,Kangiwa,Male,38,36-49,Youth,No,Climate-smart Agriculture,Yes,50125,64802,14677,29.3,Yes,Yes,No,No,No
+RH1106,RH1106,HH606,Kebbi,Dandi,North,Badariya,Male,41,36-49,Older person,Yes,VSLA,Yes,75611,77661,2050,2.7,Yes,Yes,No,No,No
+RH1107,RH1107,HH607,Kebbi,Bunza,South,Badariya,Male,62,60+,Youth,No,Financial Literacy,No,58571,61654,3083,5.3,Yes,Yes,Yes,No,No
+RH1108,RH1108,HH608,Kebbi,Koko/Besse,West,Badariya,Female,34,25-35,Older person,No,VSLA,Yes,44617,54343,9726,21.8,Yes,Yes,Yes,No,No
+RH1109,RH1109,HH609,Kebbi,Argungu,South,Kangiwa,Female,69,60+,Older person,Yes,Financial Literacy,No,72137,100181,28044,38.9,Yes,Yes,No,No,No
+RH1110,RH1110,HH610,Kebbi,Aleiro,West,Kangiwa,Female,47,36-49,Not recorded,Yes,Farmer Field School,No,87094,125718,38624,44.3,Yes,Yes,No,No,No
+RH1111,RH1111,HH611,Kebbi,Argungu,North,Gulumbe,Female,37,36-49,Youth,Yes,Climate-smart Agriculture,No,113849,138005,24156,21.2,Yes,No,Not applicable,No,No
+RH1112,RH1112,HH612,Kebbi,Birnin Kebbi,South,Ambursa,Male,38,36-49,Youth,Yes,VSLA,Yes,51408,91279,39871,77.6,Yes,No,Not applicable,No,No
+RH1113,RH1113,HH613,Kebbi,Shanga,West,Kokani,Male,40,36-49,Older person,No,Business Skills,No,93267,117262,23995,25.7,Yes,Yes,No,No,No
+RH1114,RH1114,HH614,Kebbi,Koko/Besse,West,Gulumbe,Female,52,50-59,Women,Yes,Business Skills,No,72589,82817,10228,14.1,Yes,Yes,Yes,No,No
+RH1115,RH1115,HH615,Kebbi,Zuru,North,Rafin Atiku,Male,63,60+,Female-headed household,Yes,VSLA,Yes,86920,93469,6549,7.5,Yes,Yes,No,No,Yes
+RH1116,RH1116,HH616,Kebbi,Birnin Kebbi,West,Kokani,Female,61,60+,Women,Yes,Climate-smart Agriculture,No,54564,93857,39293,72.0,Yes,No,Not applicable,No,No
+RH1117,RH1117,HH617,Kebbi,Augie,East,Makuku,Male,37,36-49,Person with disability,No,Business Skills,No,76610,115726,39116,51.1,Yes,No,Not applicable,No,No
+RH1118,RH1118,HH618,Kebbi,Jega,West,Kokani,Female,34,25-35,Female-headed household,Yes,VSLA,Yes,36720,59707,22987,62.6,Yes,Yes,No,No,No
+RH1119,RH1119,HH619,Kebbi,Kalgo,East,Kokani,Male,37,36-49,Older person,No,Business Skills,No,49461,51652,2191,4.4,Yes,Yes,No,No,No
+RH1120,RH1120,HH620,Kebbi,Suru,Central,Ambursa,Female,67,60+,Person with disability,Yes,Climate-smart Agriculture,No,119453,135469,16016,13.4,Yes,No,Not applicable,No,No
+RH1121,RH1121,HH621,Kebbi,Argungu,West,Badariya,Male,51,50-59,Youth,Yes,VSLA,No,79909,82906,2997,3.8,Yes,Yes,No,No,No
+RH1122,RH1122,HH622,Kebbi,Bunza,Central,Makuku,Male,54,50-59,Female-headed household,No,VSLA,No,105498,146629,41131,39.0,Yes,Yes,Yes,No,Yes
+RH1123,RH1123,HH623,Kebbi,Jega,Central,Kangiwa,Female,23,18-24,Older person,No,Business Skills,Yes,59851,74309,14458,24.2,Yes,Yes,Yes,No,No
+RH1124,RH1124,HH624,Kebbi,Suru,Central,Gulumbe,Male,19,18-24,Women,No,Climate-smart Agriculture,Yes,32172,30214,-1958,-6.1,No,Yes,No,No,Yes
+RH1125,RH1125,HH625,Kebbi,Yauri,South,Kangiwa,Female,30,25-35,Youth,Yes,VSLA,No,31668,41693,10025,31.7,Yes,Yes,Yes,No,No
+RH1126,RH1126,HH626,Kebbi,Koko/Besse,South,Bena,Female,62,60+,Older person,Yes,Business Skills,No,29743,47175,17432,58.6,Yes,Yes,Yes,No,No
+RH1127,RH1127,HH627,Kebbi,Birnin Kebbi,West,Badariya,Male,18,18-24,Youth,Yes,Farmer Field School,Yes,65059,88319,23260,35.8,Yes,Yes,Yes,No,No
+RH1128,RH1128,HH628,Kebbi,Shanga,East,Ambursa,Male,37,36-49,Youth,No,Farmer Field School,No,65030,62397,-2633,-4.0,No,Yes,No,No,No
+RH1129,RH1129,HH629,Kebbi,Dandi,West,Kangiwa,Male,20,18-24,Women,Yes,Business Skills,No,89558,93018,3460,3.9,Yes,Yes,Yes,No,Yes
+RH1130,RH1130,HH630,Kebbi,Zuru,North,Bena,Male,39,36-49,Person with disability,Yes,Business Skills,Yes,44628,81099,36471,81.7,Yes,Yes,Yes,No,No
+RH1131,RH1131,HH631,Kebbi,Kalgo,Central,Kangiwa,Female,61,60+,Women,No,Climate-smart Agriculture,No,49939,59826,9887,19.8,Yes,Yes,Yes,No,No
+RH1132,RH1132,HH632,Kebbi,Maiyama,Central,Makuku,Female,19,18-24,Person with disability,No,VSLA,No,101538,137491,35953,35.4,Yes,No,Not applicable,No,No
+RH1133,RH1133,HH633,Kebbi,Jega,East,Gulumbe,Male,43,36-49,Person with disability,No,Financial Literacy,Yes,32409,57135,24726,76.3,Yes,No,Not applicable,No,No
+RH1134,RH1134,HH634,Kebbi,Koko/Besse,Central,Kangiwa,Female,25,25-35,Person with disability,Yes,Business Skills,No,50683,64381,13698,27.0,Yes,Yes,No,No,No
+RH1135,RH1135,HH635,Kebbi,Koko/Besse,East,Ambursa,Male,18,18-24,Older person,Yes,VSLA,Yes,76847,83772,6925,9.0,Yes,Yes,Yes,No,No
+RH1136,RH1136,HH636,Kebbi,Jega,East,Kokani,Female,62,60+,Women,No,Climate-smart Agriculture,No,63546,69461,5915,9.3,Yes,Yes,Yes,No,No
+RH1137,RH1137,HH637,Kebbi,Maiyama,South,Bena,Male,37,36-49,Women,No,Climate-smart Agriculture,No,96097,127235,31138,32.4,Yes,Yes,Yes,No,Yes
+RH1138,RH1138,HH638,Kebbi,Suru,East,Gulumbe,Male,42,36-49,Older person,No,Business Skills,Yes,55582,67722,12140,21.8,Yes,No,Not applicable,No,No
+RH1139,RH1139,HH639,Kebbi,Suru,Central,Kangiwa,Male,62,60+,Older person,No,Climate-smart Agriculture,Yes,86312,109258,22946,26.6,Yes,Yes,Yes,No,No
+RH1140,RH1140,HH640,Kebbi,Jega,Central,Bena,Male,19,18-24,Youth,Yes,Farmer Field School,Yes,94285,113925,19640,20.8,Yes,No,Not applicable,No,No
+RH1141,RH1141,HH641,Kebbi,Birnin Kebbi,East,Bena,Female,67,60+,Person with disability,No,VSLA,Yes,51817,65866,14049,27.1,Yes,Yes,Yes,No,No
+RH1142,RH1142,HH642,Kebbi,Aleiro,Central,Rafin Atiku,Male,64,60+,Person with disability,Yes,Business Skills,Yes,72437,77247,4810,6.6,Yes,Yes,Yes,No,No
+RH1143,RH1143,HH643,Kebbi,Birnin Kebbi,West,Badariya,Female,39,36-49,Older person,No,Climate-smart Agriculture,No,60399,72238,11839,19.6,Yes,Yes,Yes,No,No
+RH1144,RH1144,HH644,Kebbi,Birnin Kebbi,Central,Rafin Atiku,Male,20,18-24,Youth,Yes,Farmer Field School,Yes,67569,81196,13627,20.2,Yes,No,Not applicable,No,No
+RH1145,RH1145,HH645,Kebbi,Dandi,East,Ambursa,Female,63,60+,Women,Yes,VSLA,Yes,45511,49638,4127,9.1,Yes,No,Not applicable,No,No
+RH1146,RH1146,HH646,Kebbi,Bunza,Central,Ambursa,Male,69,60+,Youth,No,Climate-smart Agriculture,Yes,91874,102718,10844,11.8,Yes,No,Not applicable,No,No
+RH1147,RH1147,HH647,Kebbi,Augie,East,Kangiwa,Male,62,60+,Older person,No,Farmer Field School,No,39920,84100,44180,110.7,Yes,No,Not applicable,No,No
+RH1148,RH1148,HH648,Kebbi,Bunza,Central,Gulumbe,Female,28,25-35,Female-headed household,No,Financial Literacy,No,76859,76879,20,0.0,Yes,No,Not applicable,No,No
+RH1149,RH1149,HH649,Kebbi,Yauri,North,Rafin Atiku,Female,22,18-24,Youth,No,VSLA,No,58549,64746,6197,10.6,Yes,No,Not applicable,No,No
+RH1150,RH1150,HH650,Kebbi,Bunza,North,Badariya,Male,57,50-59,Youth,No,Climate-smart Agriculture,No,77571,77159,-412,-0.5,No,No,Not applicable,No,No
+RH1151,RH1151,HH651,Kebbi,Jega,West,Bena,Male,54,50-59,Person with disability,Yes,VSLA,No,62309,96960,34651,55.6,Yes,No,Not applicable,No,No
