@@ -8,7 +8,7 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
 <style>
-  :root { --navy:#1f3a5f; --teal:#1f6e8c; --orange:#e07a2e; --green:#2e8b57; --bg:#f4f7f9; --card:#fff;
+  :root { color-scheme: light; --navy:#1f3a5f; --teal:#1f6e8c; --orange:#e07a2e; --green:#2e8b57; --bg:#f4f7f9; --card:#fff;
           --ink:#1d2530; --muted:#5d6b78; --line:#dde5eb; }
   * { box-sizing:border-box; }
   body { margin:0; font-family: "Segoe UI", Arial, sans-serif; color:var(--ink); background:var(--bg); }
@@ -19,7 +19,7 @@
   .filters { display:flex; flex-wrap:wrap; gap:12px; align-items:end; background:var(--card); padding:14px 16px;
              border:1px solid var(--line); border-radius:8px; }
   .filters label { font-size:11.5px; font-weight:600; color:var(--muted); display:block; margin-bottom:4px; text-transform:uppercase; letter-spacing:.04em; }
-  .filters select { padding:7px 10px; border:1px solid #c5d2dc; border-radius:6px; min-width:180px; font-size:14px; background:#fffdf5; }
+  .filters select { color:var(--ink); padding:7px 10px; border:1px solid #c5d2dc; border-radius:6px; min-width:180px; font-size:14px; background:#fffdf5; }
   .filters button { padding:8px 14px; border:0; border-radius:6px; background:var(--teal); color:#fff; cursor:pointer; font-size:13.5px; }
   .filters .count { margin-left:auto; font-size:13px; color:var(--muted); }
   .kpis { display:grid; grid-template-columns:repeat(6, 1fr); gap:12px; margin:16px 0; }
@@ -38,7 +38,7 @@
   .legend { background:#fff; padding:8px 10px; border-radius:6px; font-size:12px; line-height:18px; box-shadow:0 1px 4px rgba(0,0,0,.2); }
   .legend i { width:14px; height:14px; float:left; margin-right:6px; opacity:.9; }
   .metric-switch { display:flex; gap:6px; margin-bottom:8px; flex-wrap:wrap; }
-  .metric-switch button { border:1px solid #c5d2dc; background:#fff; border-radius:16px; padding:4px 11px; font-size:12.5px; cursor:pointer; }
+  .metric-switch button { border:1px solid #c5d2dc; background:#fff; color:var(--ink); border-radius:16px; padding:4px 11px; font-size:12.5px; cursor:pointer; }
   .metric-switch button.on { background:var(--teal); color:#fff; border-color:var(--teal); }
   table { width:100%; border-collapse:collapse; font-size:13px; }
   th, td { padding:7px 8px; border-bottom:1px solid var(--line); text-align:right; }
