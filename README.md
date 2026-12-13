@@ -34,6 +34,24 @@ The raw file had problems that would have changed the results if left alone. `py
 | Codes such as "F", "Y", "Business skill" | 4 | Recoded |
 | Header cell holding an ID ("RH1001") | 1 | Renamed the column |
 
+## Power BI dashboard
+
+The report is in [`powerbi/LivelihoodsDashboard.pbix`](powerbi/LivelihoodsDashboard.pbix) (also saved as a Power BI project, `.pbip`, in the same folder).
+
+**Outcomes overview**
+
+![Outcomes overview](powerbi/screens/page1-outcomes-overview.png)
+
+**Equity and accountability**
+
+![Equity and accountability](powerbi/screens/page2-equity-accountability.png)
+
+**Data quality**
+
+![Data quality](powerbi/screens/page3-data-quality.png)
+
+To refresh, open the .pbix, go to Transform data > Edit parameters, and set DataFolder to this repo's data\clean folder.
+
 ## How it is built
 
 | Step | Tool | Files |
