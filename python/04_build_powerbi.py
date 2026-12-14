@@ -77,5 +77,5 @@ pages = [
 
 pb.build(ROOT / "powerbi", "LivelihoodsDashboard", [{"name": T, "csv": "households_clean.csv", "columns": cols}],
          measures, pages,
-         data_folder=r"C:\PortfolioData\Documents\GitHub\livelihoods-resilience-meal-analytics\data\clean" + "\\")
+         data_folder=r"C:\PortfolioData\livelihoods-resilience-meal-analytics\data\clean" + "\\")
 print("Power BI project written to powerbi/")

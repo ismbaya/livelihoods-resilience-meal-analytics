@@ -50,7 +50,7 @@ The report is in [`powerbi/LivelihoodsDashboard.pbix`](powerbi/LivelihoodsDashbo
 
 ![Data quality](powerbi/screens/page3-data-quality.png)
 
-To refresh, open the .pbix, go to Transform data > Edit parameters, and set DataFolder to this repo's data\clean folder.
+To refresh, open the .pbix, go to Transform data > Edit parameters, and set DataFolder to the data\clean folder wherever you cloned this repo, ending with a backslash. It ships set to `C:\PortfolioData\livelihoods-resilience-meal-analytics\data\clean\`.
 
 ## How it is built
 

@@ -1,2 +1,2 @@
-expression DataFolder = "C:\PortfolioData\Documents\Data Analyst\Portfolio Projects\livelihoods-resilience-meal-analytics\data\clean\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+expression DataFolder = "C:\PortfolioData\livelihoods-resilience-meal-analytics\data\clean\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
 	lineageTag: b4e43aa4-2f43-1d9e-6aa8-d8efcbe5dc5e
